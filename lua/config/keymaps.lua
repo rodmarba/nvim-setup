@@ -10,3 +10,7 @@ vim.keymap.set('n', '<s-h>', ':bprevious<CR>', {desc = 'Previous buffer'})
 
 -- terminal
 vim.keymap.set('t', '<Esc>', '<C-\\><C-n>', {desc = 'Exit terminal'}) 
+
+-- delete
+vim.keymap.set("i", "<C-BS>", "<C-w>")
+vim.keymap.set("i", "<C-Del>", "<C-o>dw")
